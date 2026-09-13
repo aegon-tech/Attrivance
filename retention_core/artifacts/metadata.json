@@ -1,0 +1,169 @@
+{
+  "model_name": "Credit Card Churn Risk Predictor",
+  "model_version": "1.0.0",
+  "exported_at": "2026-09-12T05:31:07.350960Z",
+  "algorithm": "HistGradientBoostingClassifier",
+  "hyperparameters": {
+    "learning_rate": 0.1,
+    "max_depth": 5,
+    "max_iter": 200,
+    "min_samples_leaf": 25,
+    "random_state": 42
+  },
+  "preprocessing": {
+    "numerical_transformer": "passthrough",
+    "categorical_transformer": "OneHotEncoder(handle_unknown='ignore', sparse_output=False)"
+  },
+  "operating_thresholds": {
+    "primary_retention_threshold": 0.35,
+    "conservative_baseline_threshold": 0.5
+  },
+  "feature_schema": {
+    "numerical_features": [
+      "Total_Trans_Ct",
+      "Total_Trans_Amt",
+      "Total_Ct_Chng_Q4_Q1",
+      "Total_Amt_Chng_Q4_Q1",
+      "Total_Revolving_Bal",
+      "Avg_Utilization_Ratio",
+      "Contacts_Count_12_mon",
+      "Months_Inactive_12_mon",
+      "Total_Relationship_Count",
+      "Credit_Limit",
+      "Customer_Age",
+      "Months_on_book",
+      "Dependent_count"
+    ],
+    "categorical_features": [
+      "Gender",
+      "Income_Category",
+      "Education_Level",
+      "Marital_Status",
+      "Card_Category"
+    ],
+    "total_features": 18,
+    "excluded_features": [
+      "CLIENTNUM",
+      "Avg_Open_To_Buy",
+      "Naive_Bayes_Classifier_Attrition_Flag_Card_Category_Contacts_Count_12_mon_Dependent_count_Education_Level_Months_Inactive_12_mon_1",
+      "Naive_Bayes_Classifier_Attrition_Flag_Card_Category_Contacts_Count_12_mon_Dependent_count_Education_Level_Months_Inactive_12_mon_2"
+    ]
+  },
+  "categorical_levels": {
+    "Gender": [
+      "F",
+      "M"
+    ],
+    "Income_Category": [
+      "$120K +",
+      "$40K - $60K",
+      "$60K - $80K",
+      "$80K - $120K",
+      "Less than $40K",
+      "Unknown"
+    ],
+    "Education_Level": [
+      "College",
+      "Doctorate",
+      "Graduate",
+      "High School",
+      "Post-Graduate",
+      "Uneducated",
+      "Unknown"
+    ],
+    "Marital_Status": [
+      "Divorced",
+      "Married",
+      "Single",
+      "Unknown"
+    ],
+    "Card_Category": [
+      "Blue",
+      "Gold",
+      "Platinum",
+      "Silver"
+    ]
+  },
+  "numerical_ranges": {
+    "Total_Trans_Ct": {
+      "min": 10.0,
+      "max": 139.0,
+      "mean": 64.86
+    },
+    "Total_Trans_Amt": {
+      "min": 510.0,
+      "max": 18484.0,
+      "mean": 4404.09
+    },
+    "Total_Ct_Chng_Q4_Q1": {
+      "min": 0.0,
+      "max": 3.714,
+      "mean": 0.71
+    },
+    "Total_Amt_Chng_Q4_Q1": {
+      "min": 0.0,
+      "max": 3.397,
+      "mean": 0.76
+    },
+    "Total_Revolving_Bal": {
+      "min": 0.0,
+      "max": 2517.0,
+      "mean": 1162.81
+    },
+    "Avg_Utilization_Ratio": {
+      "min": 0.0,
+      "max": 0.999,
+      "mean": 0.27
+    },
+    "Contacts_Count_12_mon": {
+      "min": 0.0,
+      "max": 6.0,
+      "mean": 2.46
+    },
+    "Months_Inactive_12_mon": {
+      "min": 0.0,
+      "max": 6.0,
+      "mean": 2.34
+    },
+    "Total_Relationship_Count": {
+      "min": 1.0,
+      "max": 6.0,
+      "mean": 3.81
+    },
+    "Credit_Limit": {
+      "min": 1438.3,
+      "max": 34516.0,
+      "mean": 8631.95
+    },
+    "Customer_Age": {
+      "min": 26.0,
+      "max": 73.0,
+      "mean": 46.33
+    },
+    "Months_on_book": {
+      "min": 13.0,
+      "max": 56.0,
+      "mean": 35.93
+    },
+    "Dependent_count": {
+      "min": 0.0,
+      "max": 5.0,
+      "mean": 2.35
+    }
+  },
+  "holdout_test_metrics": {
+    "sample_size": 2026,
+    "positive_support": 325,
+    "roc_auc": 0.9927,
+    "pr_auc": 0.9658,
+    "brier_score": 0.023,
+    "f1_score_at_0_35": 0.9037,
+    "recall_at_0_35": 0.8954,
+    "precision_at_0_35": 0.9122
+  },
+  "environment": {
+    "python_version": "3.11",
+    "scikit_learn_version": "1.9.1",
+    "joblib_version": "1.6.0"
+  }
+}

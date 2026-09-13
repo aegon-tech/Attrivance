@@ -1,0 +1,1520 @@
+{
+  "target_stats": {
+    "existing_count": 8500,
+    "attrited_count": 1627,
+    "total": 10127,
+    "attrition_rate": 16.065962279055988,
+    "imbalance_ratio": 5.224
+  },
+  "numerical_stats": {
+    "Customer_Age": {
+      "count": 10127,
+      "mean": 46.32596030413745,
+      "std": 8.016814032549084,
+      "median": 46.0,
+      "min": 26.0,
+      "max": 73.0,
+      "q1": 41.0,
+      "q3": 52.0,
+      "iqr": 11.0,
+      "skewness": -0.033600038574644275
+    },
+    "Dependent_count": {
+      "count": 10127,
+      "mean": 2.3462032191172115,
+      "std": 1.2989083489037916,
+      "median": 2.0,
+      "min": 0.0,
+      "max": 5.0,
+      "q1": 1.0,
+      "q3": 3.0,
+      "iqr": 2.0,
+      "skewness": -0.020822450834201135
+    },
+    "Months_on_book": {
+      "count": 10127,
+      "mean": 35.928409203120374,
+      "std": 7.986416330871776,
+      "median": 36.0,
+      "min": 13.0,
+      "max": 56.0,
+      "q1": 31.0,
+      "q3": 40.0,
+      "iqr": 9.0,
+      "skewness": -0.10654957490172721
+    },
+    "Total_Relationship_Count": {
+      "count": 10127,
+      "mean": 3.8125802310654686,
+      "std": 1.5544078653388382,
+      "median": 4.0,
+      "min": 1.0,
+      "max": 6.0,
+      "q1": 3.0,
+      "q3": 5.0,
+      "iqr": 2.0,
+      "skewness": -0.16242835172023132
+    },
+    "Months_Inactive_12_mon": {
+      "count": 10127,
+      "mean": 2.3411671768539546,
+      "std": 1.0106223994182562,
+      "median": 2.0,
+      "min": 0.0,
+      "max": 6.0,
+      "q1": 2.0,
+      "q3": 3.0,
+      "iqr": 1.0,
+      "skewness": 0.6329673568012925
+    },
+    "Contacts_Count_12_mon": {
+      "count": 10127,
+      "mean": 2.4553174681544387,
+      "std": 1.1062251426358938,
+      "median": 2.0,
+      "min": 0.0,
+      "max": 6.0,
+      "q1": 2.0,
+      "q3": 3.0,
+      "iqr": 1.0,
+      "skewness": 0.011003996010748932
+    },
+    "Credit_Limit": {
+      "count": 10127,
+      "mean": 8631.953698034848,
+      "std": 9088.776650223113,
+      "median": 4549.0,
+      "min": 1438.3,
+      "max": 34516.0,
+      "q1": 2555.0,
+      "q3": 11067.5,
+      "iqr": 8512.5,
+      "skewness": 1.6664789242588152
+    },
+    "Total_Revolving_Bal": {
+      "count": 10127,
+      "mean": 1162.8140614199665,
+      "std": 814.9873352357697,
+      "median": 1276.0,
+      "min": 0.0,
+      "max": 2517.0,
+      "q1": 359.0,
+      "q3": 1784.0,
+      "iqr": 1425.0,
+      "skewness": -0.14881520376463916
+    },
+    "Avg_Open_To_Buy": {
+      "count": 10127,
+      "mean": 7469.139636614887,
+      "std": 9090.685323679128,
+      "median": 3474.0,
+      "min": 3.0,
+      "max": 34516.0,
+      "q1": 1324.5,
+      "q3": 9859.0,
+      "iqr": 8534.5,
+      "skewness": 1.6614504071556637
+    },
+    "Total_Amt_Chng_Q4_Q1": {
+      "count": 10127,
+      "mean": 0.7599406536980376,
+      "std": 0.21920676923070248,
+      "median": 0.736,
+      "min": 0.0,
+      "max": 3.397,
+      "q1": 0.631,
+      "q3": 0.859,
+      "iqr": 0.22799999999999998,
+      "skewness": 1.7318068495622387
+    },
+    "Total_Trans_Amt": {
+      "count": 10127,
+      "mean": 4404.086303939963,
+      "std": 3397.129253557085,
+      "median": 3899.0,
+      "min": 510.0,
+      "max": 18484.0,
+      "q1": 2155.5,
+      "q3": 4741.0,
+      "iqr": 2585.5,
+      "skewness": 2.040701078977834
+    },
+    "Total_Trans_Ct": {
+      "count": 10127,
+      "mean": 64.85869457884863,
+      "std": 23.472570449233046,
+      "median": 67.0,
+      "min": 10.0,
+      "max": 139.0,
+      "q1": 45.0,
+      "q3": 81.0,
+      "iqr": 36.0,
+      "skewness": 0.1536503056777982
+    },
+    "Total_Ct_Chng_Q4_Q1": {
+      "count": 10127,
+      "mean": 0.7122223758269962,
+      "std": 0.23808609133294173,
+      "median": 0.702,
+      "min": 0.0,
+      "max": 3.714,
+      "q1": 0.582,
+      "q3": 0.818,
+      "iqr": 0.236,
+      "skewness": 2.0637248334113356
+    },
+    "Avg_Utilization_Ratio": {
+      "count": 10127,
+      "mean": 0.2748935518909845,
+      "std": 0.2756914692523933,
+      "median": 0.176,
+      "min": 0.0,
+      "max": 0.999,
+      "q1": 0.023,
+      "q3": 0.503,
+      "iqr": 0.48,
+      "skewness": 0.7179016418495991
+    }
+  },
+  "categorical_stats": {
+    "Gender": {
+      "num_levels": 2,
+      "frequencies": {
+        "M": {
+          "count": 4769,
+          "pct": 47.091932457786115
+        },
+        "F": {
+          "count": 5358,
+          "pct": 52.908067542213885
+        }
+      }
+    },
+    "Education_Level": {
+      "num_levels": 7,
+      "frequencies": {
+        "High School": {
+          "count": 2013,
+          "pct": 19.877555050854152
+        },
+        "Graduate": {
+          "count": 3128,
+          "pct": 30.8877258813074
+        },
+        "Uneducated": {
+          "count": 1487,
+          "pct": 14.683519304828677
+        },
+        "Unknown": {
+          "count": 1519,
+          "pct": 14.999506270366346
+        },
+        "College": {
+          "count": 1013,
+          "pct": 10.002962377801916
+        },
+        "Post-Graduate": {
+          "count": 516,
+          "pct": 5.095289819294954
+        },
+        "Doctorate": {
+          "count": 451,
+          "pct": 4.4534412955465585
+        }
+      }
+    },
+    "Marital_Status": {
+      "num_levels": 4,
+      "frequencies": {
+        "Married": {
+          "count": 4687,
+          "pct": 46.28221585859583
+        },
+        "Single": {
+          "count": 3943,
+          "pct": 38.935518909844966
+        },
+        "Unknown": {
+          "count": 749,
+          "pct": 7.3960699121161255
+        },
+        "Divorced": {
+          "count": 748,
+          "pct": 7.386195319443073
+        }
+      }
+    },
+    "Income_Category": {
+      "num_levels": 6,
+      "frequencies": {
+        "$60K - $80K": {
+          "count": 1402,
+          "pct": 13.844178927619236
+        },
+        "Less than $40K": {
+          "count": 3561,
+          "pct": 35.16342450873901
+        },
+        "$80K - $120K": {
+          "count": 1535,
+          "pct": 15.157499753135184
+        },
+        "$40K - $60K": {
+          "count": 1790,
+          "pct": 17.675520884763504
+        },
+        "$120K +": {
+          "count": 727,
+          "pct": 7.1788288733089765
+        },
+        "Unknown": {
+          "count": 1112,
+          "pct": 10.980547052434087
+        }
+      }
+    },
+    "Card_Category": {
+      "num_levels": 4,
+      "frequencies": {
+        "Blue": {
+          "count": 9436,
+          "pct": 93.1766564629209
+        },
+        "Gold": {
+          "count": 116,
+          "pct": 1.1454527500740594
+        },
+        "Silver": {
+          "count": 555,
+          "pct": 5.4803989335439915
+        },
+        "Platinum": {
+          "count": 20,
+          "pct": 0.19749185346104475
+        }
+      }
+    }
+  },
+  "bivariate_numerical": {
+    "Customer_Age": {
+      "existing": {
+        "count": 8500,
+        "mean": 46.26211764705882,
+        "std": 8.08115678220044,
+        "median": 46.0,
+        "min": 26.0,
+        "max": 73.0,
+        "q1": 41.0,
+        "q3": 52.0,
+        "iqr": 11.0,
+        "skewness": -0.030228058700675513
+      },
+      "attrited": {
+        "count": 1627,
+        "mean": 46.659496004917024,
+        "std": 7.665651603482924,
+        "median": 47.0,
+        "min": 26.0,
+        "max": 68.0,
+        "q1": 41.0,
+        "q3": 52.0,
+        "iqr": 11.0,
+        "skewness": -0.03971413447674083
+      },
+      "mean_diff": 0.3973783578582015,
+      "median_diff": 1.0
+    },
+    "Dependent_count": {
+      "existing": {
+        "count": 8500,
+        "mean": 2.3354117647058823,
+        "std": 1.3032285458662236,
+        "median": 2.0,
+        "min": 0.0,
+        "max": 5.0,
+        "q1": 1.0,
+        "q3": 3.0,
+        "iqr": 2.0,
+        "skewness": -0.004491411457381994
+      },
+      "attrited": {
+        "count": 1627,
+        "mean": 2.402581438229871,
+        "std": 1.275010348451709,
+        "median": 2.0,
+        "min": 0.0,
+        "max": 5.0,
+        "q1": 2.0,
+        "q3": 3.0,
+        "iqr": 1.0,
+        "skewness": -0.10613721829180336
+      },
+      "mean_diff": 0.06716967352398884,
+      "median_diff": 0.0
+    },
+    "Months_on_book": {
+      "existing": {
+        "count": 8500,
+        "mean": 35.88058823529412,
+        "std": 8.021809583789103,
+        "median": 36.0,
+        "min": 13.0,
+        "max": 56.0,
+        "q1": 31.0,
+        "q3": 40.0,
+        "iqr": 9.0,
+        "skewness": -0.10346164795812327
+      },
+      "attrited": {
+        "count": 1627,
+        "mean": 36.178242163491085,
+        "std": 7.796548490955806,
+        "median": 36.0,
+        "min": 13.0,
+        "max": 56.0,
+        "q1": 32.0,
+        "q3": 40.0,
+        "iqr": 8.0,
+        "skewness": -0.11856350058390393
+      },
+      "mean_diff": 0.297653928196965,
+      "median_diff": 0.0
+    },
+    "Total_Relationship_Count": {
+      "existing": {
+        "count": 8500,
+        "mean": 3.9145882352941177,
+        "std": 1.528949225662515,
+        "median": 4.0,
+        "min": 1.0,
+        "max": 6.0,
+        "q1": 3.0,
+        "q3": 5.0,
+        "iqr": 2.0,
+        "skewness": -0.23834524280372674
+      },
+      "attrited": {
+        "count": 1627,
+        "mean": 3.279655808236017,
+        "std": 1.5777817363033562,
+        "median": 3.0,
+        "min": 1.0,
+        "max": 6.0,
+        "q1": 2.0,
+        "q3": 5.0,
+        "iqr": 3.0,
+        "skewness": 0.26493478502402096
+      },
+      "mean_diff": -0.6349324270581005,
+      "median_diff": -1.0
+    },
+    "Months_Inactive_12_mon": {
+      "existing": {
+        "count": 8500,
+        "mean": 2.273764705882353,
+        "std": 1.0167412356411805,
+        "median": 2.0,
+        "min": 0.0,
+        "max": 6.0,
+        "q1": 1.0,
+        "q3": 3.0,
+        "iqr": 2.0,
+        "skewness": 0.7261954556660306
+      },
+      "attrited": {
+        "count": 1627,
+        "mean": 2.693300553165335,
+        "std": 0.8996230507687591,
+        "median": 3.0,
+        "min": 0.0,
+        "max": 6.0,
+        "q1": 2.0,
+        "q3": 3.0,
+        "iqr": 1.0,
+        "skewness": 0.3774799569874016
+      },
+      "mean_diff": 0.4195358472829822,
+      "median_diff": 1.0
+    },
+    "Contacts_Count_12_mon": {
+      "existing": {
+        "count": 8500,
+        "mean": 2.3563529411764708,
+        "std": 1.0814356712688278,
+        "median": 2.0,
+        "min": 0.0,
+        "max": 5.0,
+        "q1": 2.0,
+        "q3": 3.0,
+        "iqr": 1.0,
+        "skewness": -0.09896059775096723
+      },
+      "attrited": {
+        "count": 1627,
+        "mean": 2.972341733251383,
+        "std": 1.0905372300761906,
+        "median": 3.0,
+        "min": 0.0,
+        "max": 6.0,
+        "q1": 2.0,
+        "q3": 4.0,
+        "iqr": 2.0,
+        "skewness": 0.4503816380454644
+      },
+      "mean_diff": 0.6159887920749121,
+      "median_diff": 1.0
+    },
+    "Credit_Limit": {
+      "existing": {
+        "count": 8500,
+        "mean": 8726.877517646963,
+        "std": 9084.969807124893,
+        "median": 4643.5,
+        "min": 1438.3,
+        "max": 34516.0,
+        "q1": 2602.0,
+        "q3": 11252.75,
+        "iqr": 8650.75,
+        "skewness": 1.642107454280101
+      },
+      "attrited": {
+        "count": 1627,
+        "mean": 8136.03945912722,
+        "std": 9095.334104641084,
+        "median": 4178.0,
+        "min": 1438.3,
+        "max": 34516.0,
+        "q1": 2114.0,
+        "q3": 9933.5,
+        "iqr": 7819.5,
+        "skewness": 1.8027636455733465
+      },
+      "mean_diff": -590.8380585197428,
+      "median_diff": -465.5
+    },
+    "Total_Revolving_Bal": {
+      "existing": {
+        "count": 8500,
+        "mean": 1256.6041176470587,
+        "std": 757.7453536936566,
+        "median": 1364.0,
+        "min": 0.0,
+        "max": 2517.0,
+        "q1": 800.0,
+        "q3": 1807.0,
+        "iqr": 1007.0,
+        "skewness": -0.3451157696135018
+      },
+      "attrited": {
+        "count": 1627,
+        "mean": 672.8229870928088,
+        "std": 921.3855819044409,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 2517.0,
+        "q1": 0.0,
+        "q3": 1303.5,
+        "iqr": 1303.5,
+        "skewness": 1.0231104624560017
+      },
+      "mean_diff": -583.7811305542499,
+      "median_diff": -1364.0
+    },
+    "Avg_Open_To_Buy": {
+      "existing": {
+        "count": 8500,
+        "mean": 7470.273399999916,
+        "std": 9087.6718623522,
+        "median": 3469.5,
+        "min": 15.0,
+        "max": 34516.0,
+        "q1": 1184.5,
+        "q3": 9978.25,
+        "iqr": 8793.75,
+        "skewness": 1.6351889381637226
+      },
+      "attrited": {
+        "count": 1627,
+        "mean": 7463.216472034408,
+        "std": 9109.208128933895,
+        "median": 3488.0,
+        "min": 3.0,
+        "max": 34516.0,
+        "q1": 1587.0,
+        "q3": 9257.5,
+        "iqr": 7670.5,
+        "skewness": 1.7977801944309069
+      },
+      "mean_diff": -7.056927965508294,
+      "median_diff": 18.5
+    },
+    "Total_Amt_Chng_Q4_Q1": {
+      "existing": {
+        "count": 8500,
+        "mean": 0.772509529411769,
+        "std": 0.2177832186476344,
+        "median": 0.743,
+        "min": 0.256,
+        "max": 3.397,
+        "q1": 0.643,
+        "q3": 0.86,
+        "iqr": 0.21699999999999997,
+        "skewness": 2.1440636234956325
+      },
+      "attrited": {
+        "count": 1627,
+        "mean": 0.6942765826674863,
+        "std": 0.2149243259624319,
+        "median": 0.701,
+        "min": 0.0,
+        "max": 1.492,
+        "q1": 0.5445,
+        "q3": 0.856,
+        "iqr": 0.3115,
+        "skewness": -0.2150189126967187
+      },
+      "mean_diff": -0.07823294674428272,
+      "median_diff": -0.04200000000000004
+    },
+    "Total_Trans_Amt": {
+      "existing": {
+        "count": 8500,
+        "mean": 4654.655882352941,
+        "std": 3512.7726346617,
+        "median": 4100.0,
+        "min": 816.0,
+        "max": 18484.0,
+        "q1": 2384.75,
+        "q3": 4781.25,
+        "iqr": 2396.5,
+        "skewness": 1.9955959119723314
+      },
+      "attrited": {
+        "count": 1627,
+        "mean": 3095.025814382299,
+        "std": 2308.2276285737216,
+        "median": 2329.0,
+        "min": 510.0,
+        "max": 10583.0,
+        "q1": 1903.5,
+        "q3": 2772.0,
+        "iqr": 868.5,
+        "skewness": 1.6837820559810988
+      },
+      "mean_diff": -1559.6300679706424,
+      "median_diff": -1771.0
+    },
+    "Total_Trans_Ct": {
+      "existing": {
+        "count": 8500,
+        "mean": 68.67258823529411,
+        "std": 22.91901110208508,
+        "median": 71.0,
+        "min": 11.0,
+        "max": 139.0,
+        "q1": 54.0,
+        "q3": 82.0,
+        "iqr": 28.0,
+        "skewness": -0.0036415093597657296
+      },
+      "attrited": {
+        "count": 1627,
+        "mean": 44.93362015980332,
+        "std": 14.568429340266865,
+        "median": 43.0,
+        "min": 10.0,
+        "max": 94.0,
+        "q1": 37.0,
+        "q3": 51.0,
+        "iqr": 14.0,
+        "skewness": 0.4854966686460797
+      },
+      "mean_diff": -23.738968075490796,
+      "median_diff": -28.0
+    },
+    "Total_Ct_Chng_Q4_Q1": {
+      "existing": {
+        "count": 8500,
+        "mean": 0.7424341176470571,
+        "std": 0.2280544978624173,
+        "median": 0.721,
+        "min": 0.028,
+        "max": 3.714,
+        "q1": 0.617,
+        "q3": 0.833,
+        "iqr": 0.21599999999999997,
+        "skewness": 2.656981509080518
+      },
+      "attrited": {
+        "count": 1627,
+        "mean": 0.5543859864781803,
+        "std": 0.22685371903585974,
+        "median": 0.531,
+        "min": 0.0,
+        "max": 2.5,
+        "q1": 0.4,
+        "q3": 0.692,
+        "iqr": 0.2919999999999999,
+        "skewness": 1.0493873050045566
+      },
+      "mean_diff": -0.18804813116887686,
+      "median_diff": -0.18999999999999995
+    },
+    "Avg_Utilization_Ratio": {
+      "existing": {
+        "count": 8500,
+        "mean": 0.2964117647058822,
+        "std": 0.27256781304868866,
+        "median": 0.211,
+        "min": 0.0,
+        "max": 0.994,
+        "q1": 0.055,
+        "q3": 0.52925,
+        "iqr": 0.47425,
+        "skewness": 0.5995072761718838
+      },
+      "attrited": {
+        "count": 1627,
+        "mean": 0.16247510755992617,
+        "std": 0.2644576219162126,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.999,
+        "q1": 0.0,
+        "q3": 0.231,
+        "iqr": 0.231,
+        "skewness": 1.6286464384582944
+      },
+      "mean_diff": -0.13393665714595604,
+      "median_diff": -0.211
+    }
+  },
+  "bivariate_categorical": {
+    "Gender": {
+      "M": {
+        "existing": 4072,
+        "attrited": 697,
+        "total": 4769,
+        "attrition_rate": 14.615223317257286
+      },
+      "F": {
+        "existing": 4428,
+        "attrited": 930,
+        "total": 5358,
+        "attrition_rate": 17.357222844344903
+      }
+    },
+    "Education_Level": {
+      "High School": {
+        "existing": 1707,
+        "attrited": 306,
+        "total": 2013,
+        "attrition_rate": 15.201192250372578
+      },
+      "Graduate": {
+        "existing": 2641,
+        "attrited": 487,
+        "total": 3128,
+        "attrition_rate": 15.569053708439897
+      },
+      "Uneducated": {
+        "existing": 1250,
+        "attrited": 237,
+        "total": 1487,
+        "attrition_rate": 15.93813046402152
+      },
+      "Unknown": {
+        "existing": 1263,
+        "attrited": 256,
+        "total": 1519,
+        "attrition_rate": 16.853192890059248
+      },
+      "College": {
+        "existing": 859,
+        "attrited": 154,
+        "total": 1013,
+        "attrition_rate": 15.202369200394866
+      },
+      "Post-Graduate": {
+        "existing": 424,
+        "attrited": 92,
+        "total": 516,
+        "attrition_rate": 17.829457364341085
+      },
+      "Doctorate": {
+        "existing": 356,
+        "attrited": 95,
+        "total": 451,
+        "attrition_rate": 21.06430155210643
+      }
+    },
+    "Marital_Status": {
+      "Married": {
+        "existing": 3978,
+        "attrited": 709,
+        "total": 4687,
+        "attrition_rate": 15.126946874333264
+      },
+      "Single": {
+        "existing": 3275,
+        "attrited": 668,
+        "total": 3943,
+        "attrition_rate": 16.941415166117167
+      },
+      "Unknown": {
+        "existing": 620,
+        "attrited": 129,
+        "total": 749,
+        "attrition_rate": 17.222963951935917
+      },
+      "Divorced": {
+        "existing": 627,
+        "attrited": 121,
+        "total": 748,
+        "attrition_rate": 16.176470588235293
+      }
+    },
+    "Income_Category": {
+      "$60K - $80K": {
+        "existing": 1213,
+        "attrited": 189,
+        "total": 1402,
+        "attrition_rate": 13.480741797432238
+      },
+      "Less than $40K": {
+        "existing": 2949,
+        "attrited": 612,
+        "total": 3561,
+        "attrition_rate": 17.186183656276327
+      },
+      "$80K - $120K": {
+        "existing": 1293,
+        "attrited": 242,
+        "total": 1535,
+        "attrition_rate": 15.765472312703583
+      },
+      "$40K - $60K": {
+        "existing": 1519,
+        "attrited": 271,
+        "total": 1790,
+        "attrition_rate": 15.139664804469275
+      },
+      "$120K +": {
+        "existing": 601,
+        "attrited": 126,
+        "total": 727,
+        "attrition_rate": 17.33149931224209
+      },
+      "Unknown": {
+        "existing": 925,
+        "attrited": 187,
+        "total": 1112,
+        "attrition_rate": 16.81654676258993
+      }
+    },
+    "Card_Category": {
+      "Blue": {
+        "existing": 7917,
+        "attrited": 1519,
+        "total": 9436,
+        "attrition_rate": 16.097922848664687
+      },
+      "Gold": {
+        "existing": 95,
+        "attrited": 21,
+        "total": 116,
+        "attrition_rate": 18.103448275862068
+      },
+      "Silver": {
+        "existing": 473,
+        "attrited": 82,
+        "total": 555,
+        "attrition_rate": 14.774774774774773
+      },
+      "Platinum": {
+        "existing": 15,
+        "attrited": 5,
+        "total": 20,
+        "attrition_rate": 25.0
+      }
+    }
+  },
+  "cat_tests": [
+    {
+      "variable": "Gender",
+      "test": "Chi-square Test of Independence",
+      "df": 1,
+      "statistic": 14.068218798353648,
+      "p_value": 0.00017629768002869195,
+      "effect_size_metric": "Cramer's V",
+      "effect_size": 0.037271695731361444
+    },
+    {
+      "variable": "Education_Level",
+      "test": "Chi-square Test of Independence",
+      "df": 6,
+      "statistic": 12.511205404830509,
+      "p_value": 0.051489131473366534,
+      "effect_size_metric": "Cramer's V",
+      "effect_size": 0.035148692325830684
+    },
+    {
+      "variable": "Marital_Status",
+      "test": "Chi-square Test of Independence",
+      "df": 3,
+      "statistic": 6.05609739672662,
+      "p_value": 0.10891263394840245,
+      "effect_size_metric": "Cramer's V",
+      "effect_size": 0.02445434419096276
+    },
+    {
+      "variable": "Income_Category",
+      "test": "Chi-square Test of Independence",
+      "df": 5,
+      "statistic": 12.832259274756897,
+      "p_value": 0.025002425704390596,
+      "effect_size_metric": "Cramer's V",
+      "effect_size": 0.03559681634826646
+    },
+    {
+      "variable": "Card_Category",
+      "test": "Chi-square Test of Independence",
+      "df": 3,
+      "statistic": 2.2342267000046805,
+      "p_value": 0.5252382797994759,
+      "effect_size_metric": "Cramer's V",
+      "effect_size": 0.014853308924884009
+    }
+  ],
+  "num_tests": [
+    {
+      "variable": "Customer_Age",
+      "u_stat": 7104960.5,
+      "z_u": 1.7618232450145057,
+      "p_value_mw": 0.07809916605475231,
+      "rank_biserial": -0.027507935934054015,
+      "t_stat_welch": 1.898750197469021,
+      "df_welch": 2370.834136787443,
+      "p_value_welch": 0.05759732810162599,
+      "cohens_d": 0.049573881057239845
+    },
+    {
+      "variable": "Dependent_count",
+      "u_stat": 7137310.0,
+      "z_u": 2.111510568098377,
+      "p_value_mw": 0.034728450523224375,
+      "rank_biserial": -0.032186268484037744,
+      "t_stat_welch": 1.939843300637063,
+      "df_welch": 2323.5767718405455,
+      "p_value_welch": 0.05239873650226423,
+      "cohens_d": 0.05171917757872375
+    },
+    {
+      "variable": "Months_on_book",
+      "u_stat": 7079837.5,
+      "z_u": 1.5395666085416349,
+      "p_value_mw": 0.12366603004892318,
+      "rank_biserial": -0.023874688166600384,
+      "t_stat_welch": 1.4042246373276923,
+      "df_welch": 2333.3935352733247,
+      "p_value_welch": 0.16025196754657456,
+      "cohens_d": 0.03727167483818327
+    },
+    {
+      "variable": "Total_Relationship_Count",
+      "u_stat": 5315342.0,
+      "z_u": -15.061403878459897,
+      "p_value_mw": 0.0,
+      "rank_biserial": 0.2313038070790701,
+      "t_stat_welch": -14.944451354286988,
+      "df_welch": 2249.1678559571815,
+      "p_value_welch": 0.0,
+      "cohens_d": -0.41312648930927587
+    },
+    {
+      "variable": "Months_Inactive_12_mon",
+      "u_stat": 8687418.0,
+      "z_u": 17.29180582240832,
+      "p_value_mw": 0.0,
+      "rank_biserial": -0.2563603890234643,
+      "t_stat_welch": 16.861874743199813,
+      "df_welch": 2489.8181767543088,
+      "p_value_welch": 0.0,
+      "cohens_d": 0.4200151141415262
+    },
+    {
+      "variable": "Contacts_Count_12_mon",
+      "u_stat": 8890849.5,
+      "z_u": 19.022490953625784,
+      "p_value_mw": 0.0,
+      "rank_biserial": -0.28578032466828157,
+      "t_stat_welch": 20.9014213290687,
+      "df_welch": 2280.2775369187643,
+      "p_value_welch": 0.0,
+      "cohens_d": 0.5688312743191714
+    },
+    {
+      "variable": "Credit_Limit",
+      "u_stat": 6361348.0,
+      "z_u": -5.122959687347527,
+      "p_value_mw": 3.0077667290129284e-07,
+      "rank_biserial": 0.08003210528218663,
+      "t_stat_welch": -2.4009997637592053,
+      "df_welch": 2290.3748573428866,
+      "p_value_welch": 0.016350347055591907,
+      "cohens_d": -0.06502275664784923
+    },
+    {
+      "variable": "Total_Revolving_Bal",
+      "u_stat": 4318784.0,
+      "z_u": -24.206173575525312,
+      "p_value_mw": 0.0,
+      "rank_biserial": 0.37542441881485233,
+      "t_stat_welch": -24.047347301138128,
+      "df_welch": 2067.622340970623,
+      "p_value_welch": 0.0,
+      "cohens_d": -0.7424185565513371
+    },
+    {
+      "variable": "Avg_Open_To_Buy",
+      "u_stat": 7213717.0,
+      "z_u": 2.767299159689612,
+      "p_value_mw": 0.005652286064217638,
+      "rank_biserial": -0.04323612567337937,
+      "t_stat_welch": -0.028639321316684927,
+      "df_welch": 2288.6527124051304,
+      "p_value_welch": 0.9771522510603543,
+      "cohens_d": -0.0007762428834062527
+    },
+    {
+      "variable": "Total_Amt_Chng_Q4_Q1",
+      "u_stat": 5806261.5,
+      "z_u": -10.260239574667716,
+      "p_value_mw": 0.0,
+      "rank_biserial": 0.16030782023934342,
+      "t_stat_welch": -13.422538637858974,
+      "df_welch": 2310.8716024975142,
+      "p_value_welch": 0.0,
+      "cohens_d": -0.35997863859693047
+    },
+    {
+      "variable": "Total_Trans_Amt",
+      "u_stat": 4481880.0,
+      "z_u": -22.518759502149607,
+      "p_value_mw": 0.0,
+      "rank_biserial": 0.35183773816840813,
+      "t_stat_welch": -22.685916529888686,
+      "df_welch": 3264.469880496071,
+      "p_value_welch": 0.0,
+      "cohens_d": -0.46574693924214333
+    },
+    {
+      "variable": "Total_Trans_Ct",
+      "u_stat": 2826174.0,
+      "z_u": -37.847727404605855,
+      "p_value_mw": 0.0,
+      "rank_biserial": 0.5912832712679417,
+      "t_stat_welch": -54.14187250943465,
+      "df_welch": 3386.1116942366043,
+      "p_value_welch": 0.0,
+      "cohens_d": -1.0892084054059918
+    },
+    {
+      "variable": "Total_Ct_Chng_Q4_Q1",
+      "u_stat": 3522217.0,
+      "z_u": -31.401868528978078,
+      "p_value_mw": 0.0,
+      "rank_biserial": 0.49062265447051595,
+      "t_stat_welch": -30.60666189364474,
+      "df_welch": 2299.4615789419645,
+      "p_value_welch": 0.0,
+      "cohens_d": -0.825271692495887
+    },
+    {
+      "variable": "Avg_Utilization_Ratio",
+      "u_stat": 4320406.5,
+      "z_u": -24.18950931459794,
+      "p_value_mw": 0.0,
+      "rank_biserial": 0.3751897754799523,
+      "t_stat_welch": -18.622776135035398,
+      "df_welch": 2335.9834940277824,
+      "p_value_welch": 0.0,
+      "cohens_d": -0.49371796076256086
+    }
+  ],
+  "multiple_testing": [
+    {
+      "variable": "Total_Relationship_Count",
+      "family": "Numerical (Mann-Whitney U)",
+      "stat_val": -15.061403878459897,
+      "p_raw": 0.0,
+      "effect_metric": "Rank-Biserial r_rb",
+      "effect_size": 0.2313038070790701,
+      "rank": 1,
+      "p_bonferroni": 0.0,
+      "bh_threshold": 0.002631578947368421,
+      "significant_fdr": true,
+      "significant_bonferroni": true
+    },
+    {
+      "variable": "Months_Inactive_12_mon",
+      "family": "Numerical (Mann-Whitney U)",
+      "stat_val": 17.29180582240832,
+      "p_raw": 0.0,
+      "effect_metric": "Rank-Biserial r_rb",
+      "effect_size": -0.2563603890234643,
+      "rank": 2,
+      "p_bonferroni": 0.0,
+      "bh_threshold": 0.005263157894736842,
+      "significant_fdr": true,
+      "significant_bonferroni": true
+    },
+    {
+      "variable": "Contacts_Count_12_mon",
+      "family": "Numerical (Mann-Whitney U)",
+      "stat_val": 19.022490953625784,
+      "p_raw": 0.0,
+      "effect_metric": "Rank-Biserial r_rb",
+      "effect_size": -0.28578032466828157,
+      "rank": 3,
+      "p_bonferroni": 0.0,
+      "bh_threshold": 0.007894736842105263,
+      "significant_fdr": true,
+      "significant_bonferroni": true
+    },
+    {
+      "variable": "Total_Revolving_Bal",
+      "family": "Numerical (Mann-Whitney U)",
+      "stat_val": -24.206173575525312,
+      "p_raw": 0.0,
+      "effect_metric": "Rank-Biserial r_rb",
+      "effect_size": 0.37542441881485233,
+      "rank": 4,
+      "p_bonferroni": 0.0,
+      "bh_threshold": 0.010526315789473684,
+      "significant_fdr": true,
+      "significant_bonferroni": true
+    },
+    {
+      "variable": "Total_Amt_Chng_Q4_Q1",
+      "family": "Numerical (Mann-Whitney U)",
+      "stat_val": -10.260239574667716,
+      "p_raw": 0.0,
+      "effect_metric": "Rank-Biserial r_rb",
+      "effect_size": 0.16030782023934342,
+      "rank": 5,
+      "p_bonferroni": 0.0,
+      "bh_threshold": 0.013157894736842105,
+      "significant_fdr": true,
+      "significant_bonferroni": true
+    },
+    {
+      "variable": "Total_Trans_Amt",
+      "family": "Numerical (Mann-Whitney U)",
+      "stat_val": -22.518759502149607,
+      "p_raw": 0.0,
+      "effect_metric": "Rank-Biserial r_rb",
+      "effect_size": 0.35183773816840813,
+      "rank": 6,
+      "p_bonferroni": 0.0,
+      "bh_threshold": 0.015789473684210527,
+      "significant_fdr": true,
+      "significant_bonferroni": true
+    },
+    {
+      "variable": "Total_Trans_Ct",
+      "family": "Numerical (Mann-Whitney U)",
+      "stat_val": -37.847727404605855,
+      "p_raw": 0.0,
+      "effect_metric": "Rank-Biserial r_rb",
+      "effect_size": 0.5912832712679417,
+      "rank": 7,
+      "p_bonferroni": 0.0,
+      "bh_threshold": 0.018421052631578946,
+      "significant_fdr": true,
+      "significant_bonferroni": true
+    },
+    {
+      "variable": "Total_Ct_Chng_Q4_Q1",
+      "family": "Numerical (Mann-Whitney U)",
+      "stat_val": -31.401868528978078,
+      "p_raw": 0.0,
+      "effect_metric": "Rank-Biserial r_rb",
+      "effect_size": 0.49062265447051595,
+      "rank": 8,
+      "p_bonferroni": 0.0,
+      "bh_threshold": 0.021052631578947368,
+      "significant_fdr": true,
+      "significant_bonferroni": true
+    },
+    {
+      "variable": "Avg_Utilization_Ratio",
+      "family": "Numerical (Mann-Whitney U)",
+      "stat_val": -24.18950931459794,
+      "p_raw": 0.0,
+      "effect_metric": "Rank-Biserial r_rb",
+      "effect_size": 0.3751897754799523,
+      "rank": 9,
+      "p_bonferroni": 0.0,
+      "bh_threshold": 0.02368421052631579,
+      "significant_fdr": true,
+      "significant_bonferroni": true
+    },
+    {
+      "variable": "Credit_Limit",
+      "family": "Numerical (Mann-Whitney U)",
+      "stat_val": -5.122959687347527,
+      "p_raw": 3.0077667290129284e-07,
+      "effect_metric": "Rank-Biserial r_rb",
+      "effect_size": 0.08003210528218663,
+      "rank": 10,
+      "p_bonferroni": 5.714756785124564e-06,
+      "bh_threshold": 0.02631578947368421,
+      "significant_fdr": true,
+      "significant_bonferroni": true
+    },
+    {
+      "variable": "Gender",
+      "family": "Categorical (Chi2)",
+      "stat_val": 14.068218798353648,
+      "p_raw": 0.00017629768002869195,
+      "effect_metric": "Cramer's V",
+      "effect_size": 0.037271695731361444,
+      "rank": 11,
+      "p_bonferroni": 0.003349655920545147,
+      "bh_threshold": 0.028947368421052635,
+      "significant_fdr": true,
+      "significant_bonferroni": true
+    },
+    {
+      "variable": "Avg_Open_To_Buy",
+      "family": "Numerical (Mann-Whitney U)",
+      "stat_val": 2.767299159689612,
+      "p_raw": 0.005652286064217638,
+      "effect_metric": "Rank-Biserial r_rb",
+      "effect_size": -0.04323612567337937,
+      "rank": 12,
+      "p_bonferroni": 0.10739343522013511,
+      "bh_threshold": 0.031578947368421054,
+      "significant_fdr": true,
+      "significant_bonferroni": false
+    },
+    {
+      "variable": "Income_Category",
+      "family": "Categorical (Chi2)",
+      "stat_val": 12.832259274756897,
+      "p_raw": 0.025002425704390596,
+      "effect_metric": "Cramer's V",
+      "effect_size": 0.03559681634826646,
+      "rank": 13,
+      "p_bonferroni": 0.4750460883834213,
+      "bh_threshold": 0.034210526315789476,
+      "significant_fdr": true,
+      "significant_bonferroni": false
+    },
+    {
+      "variable": "Dependent_count",
+      "family": "Numerical (Mann-Whitney U)",
+      "stat_val": 2.111510568098377,
+      "p_raw": 0.034728450523224375,
+      "effect_metric": "Rank-Biserial r_rb",
+      "effect_size": -0.032186268484037744,
+      "rank": 14,
+      "p_bonferroni": 0.6598405599412631,
+      "bh_threshold": 0.03684210526315789,
+      "significant_fdr": true,
+      "significant_bonferroni": false
+    },
+    {
+      "variable": "Education_Level",
+      "family": "Categorical (Chi2)",
+      "stat_val": 12.511205404830509,
+      "p_raw": 0.051489131473366534,
+      "effect_metric": "Cramer's V",
+      "effect_size": 0.035148692325830684,
+      "rank": 15,
+      "p_bonferroni": 0.9782934979939641,
+      "bh_threshold": 0.03947368421052632,
+      "significant_fdr": false,
+      "significant_bonferroni": false
+    },
+    {
+      "variable": "Customer_Age",
+      "family": "Numerical (Mann-Whitney U)",
+      "stat_val": 1.7618232450145057,
+      "p_raw": 0.07809916605475231,
+      "effect_metric": "Rank-Biserial r_rb",
+      "effect_size": -0.027507935934054015,
+      "rank": 16,
+      "p_bonferroni": 1.0,
+      "bh_threshold": 0.042105263157894736,
+      "significant_fdr": false,
+      "significant_bonferroni": false
+    },
+    {
+      "variable": "Marital_Status",
+      "family": "Categorical (Chi2)",
+      "stat_val": 6.05609739672662,
+      "p_raw": 0.10891263394840245,
+      "effect_metric": "Cramer's V",
+      "effect_size": 0.02445434419096276,
+      "rank": 17,
+      "p_bonferroni": 1.0,
+      "bh_threshold": 0.04473684210526316,
+      "significant_fdr": false,
+      "significant_bonferroni": false
+    },
+    {
+      "variable": "Months_on_book",
+      "family": "Numerical (Mann-Whitney U)",
+      "stat_val": 1.5395666085416349,
+      "p_raw": 0.12366603004892318,
+      "effect_metric": "Rank-Biserial r_rb",
+      "effect_size": -0.023874688166600384,
+      "rank": 18,
+      "p_bonferroni": 1.0,
+      "bh_threshold": 0.04736842105263158,
+      "significant_fdr": false,
+      "significant_bonferroni": false
+    },
+    {
+      "variable": "Card_Category",
+      "family": "Categorical (Chi2)",
+      "stat_val": 2.2342267000046805,
+      "p_raw": 0.5252382797994759,
+      "effect_metric": "Cramer's V",
+      "effect_size": 0.014853308924884009,
+      "rank": 19,
+      "p_bonferroni": 1.0,
+      "bh_threshold": 0.05,
+      "significant_fdr": false,
+      "significant_bonferroni": false
+    }
+  ],
+  "correlation_matrix": {
+    "Customer_Age": {
+      "Customer_Age": 1.0,
+      "Dependent_count": -0.1223,
+      "Months_on_book": 0.7889,
+      "Total_Relationship_Count": -0.0109,
+      "Months_Inactive_12_mon": 0.0544,
+      "Contacts_Count_12_mon": -0.0185,
+      "Credit_Limit": 0.0025,
+      "Total_Revolving_Bal": 0.0148,
+      "Avg_Open_To_Buy": 0.0012,
+      "Total_Amt_Chng_Q4_Q1": -0.062,
+      "Total_Trans_Amt": -0.0464,
+      "Total_Trans_Ct": -0.0671,
+      "Total_Ct_Chng_Q4_Q1": -0.0121,
+      "Avg_Utilization_Ratio": 0.0071
+    },
+    "Dependent_count": {
+      "Customer_Age": -0.1223,
+      "Dependent_count": 1.0,
+      "Months_on_book": -0.1031,
+      "Total_Relationship_Count": -0.0391,
+      "Months_Inactive_12_mon": -0.0108,
+      "Contacts_Count_12_mon": -0.0405,
+      "Credit_Limit": 0.0681,
+      "Total_Revolving_Bal": -0.0027,
+      "Avg_Open_To_Buy": 0.0683,
+      "Total_Amt_Chng_Q4_Q1": -0.0354,
+      "Total_Trans_Amt": 0.025,
+      "Total_Trans_Ct": 0.0499,
+      "Total_Ct_Chng_Q4_Q1": 0.0111,
+      "Avg_Utilization_Ratio": -0.0371
+    },
+    "Months_on_book": {
+      "Customer_Age": 0.7889,
+      "Dependent_count": -0.1031,
+      "Months_on_book": 1.0,
+      "Total_Relationship_Count": -0.0092,
+      "Months_Inactive_12_mon": 0.0742,
+      "Contacts_Count_12_mon": -0.0108,
+      "Credit_Limit": 0.0075,
+      "Total_Revolving_Bal": 0.0086,
+      "Avg_Open_To_Buy": 0.0067,
+      "Total_Amt_Chng_Q4_Q1": -0.049,
+      "Total_Trans_Amt": -0.0386,
+      "Total_Trans_Ct": -0.0498,
+      "Total_Ct_Chng_Q4_Q1": -0.0141,
+      "Avg_Utilization_Ratio": -0.0075
+    },
+    "Total_Relationship_Count": {
+      "Customer_Age": -0.0109,
+      "Dependent_count": -0.0391,
+      "Months_on_book": -0.0092,
+      "Total_Relationship_Count": 1.0,
+      "Months_Inactive_12_mon": -0.0037,
+      "Contacts_Count_12_mon": 0.0552,
+      "Credit_Limit": -0.0714,
+      "Total_Revolving_Bal": 0.0137,
+      "Avg_Open_To_Buy": -0.0726,
+      "Total_Amt_Chng_Q4_Q1": 0.0501,
+      "Total_Trans_Amt": -0.3472,
+      "Total_Trans_Ct": -0.2419,
+      "Total_Ct_Chng_Q4_Q1": 0.0408,
+      "Avg_Utilization_Ratio": 0.0677
+    },
+    "Months_Inactive_12_mon": {
+      "Customer_Age": 0.0544,
+      "Dependent_count": -0.0108,
+      "Months_on_book": 0.0742,
+      "Total_Relationship_Count": -0.0037,
+      "Months_Inactive_12_mon": 1.0,
+      "Contacts_Count_12_mon": 0.0295,
+      "Credit_Limit": -0.0204,
+      "Total_Revolving_Bal": -0.0422,
+      "Avg_Open_To_Buy": -0.0166,
+      "Total_Amt_Chng_Q4_Q1": -0.0322,
+      "Total_Trans_Amt": -0.037,
+      "Total_Trans_Ct": -0.0428,
+      "Total_Ct_Chng_Q4_Q1": -0.039,
+      "Avg_Utilization_Ratio": -0.0075
+    },
+    "Contacts_Count_12_mon": {
+      "Customer_Age": -0.0185,
+      "Dependent_count": -0.0405,
+      "Months_on_book": -0.0108,
+      "Total_Relationship_Count": 0.0552,
+      "Months_Inactive_12_mon": 0.0295,
+      "Contacts_Count_12_mon": 1.0,
+      "Credit_Limit": 0.0208,
+      "Total_Revolving_Bal": -0.0539,
+      "Avg_Open_To_Buy": 0.0256,
+      "Total_Amt_Chng_Q4_Q1": -0.0244,
+      "Total_Trans_Amt": -0.1128,
+      "Total_Trans_Ct": -0.1522,
+      "Total_Ct_Chng_Q4_Q1": -0.095,
+      "Avg_Utilization_Ratio": -0.0555
+    },
+    "Credit_Limit": {
+      "Customer_Age": 0.0025,
+      "Dependent_count": 0.0681,
+      "Months_on_book": 0.0075,
+      "Total_Relationship_Count": -0.0714,
+      "Months_Inactive_12_mon": -0.0204,
+      "Contacts_Count_12_mon": 0.0208,
+      "Credit_Limit": 1.0,
+      "Total_Revolving_Bal": 0.0425,
+      "Avg_Open_To_Buy": 0.996,
+      "Total_Amt_Chng_Q4_Q1": 0.0128,
+      "Total_Trans_Amt": 0.1717,
+      "Total_Trans_Ct": 0.0759,
+      "Total_Ct_Chng_Q4_Q1": -0.002,
+      "Avg_Utilization_Ratio": -0.483
+    },
+    "Total_Revolving_Bal": {
+      "Customer_Age": 0.0148,
+      "Dependent_count": -0.0027,
+      "Months_on_book": 0.0086,
+      "Total_Relationship_Count": 0.0137,
+      "Months_Inactive_12_mon": -0.0422,
+      "Contacts_Count_12_mon": -0.0539,
+      "Credit_Limit": 0.0425,
+      "Total_Revolving_Bal": 1.0,
+      "Avg_Open_To_Buy": -0.0472,
+      "Total_Amt_Chng_Q4_Q1": 0.0582,
+      "Total_Trans_Amt": 0.0644,
+      "Total_Trans_Ct": 0.0561,
+      "Total_Ct_Chng_Q4_Q1": 0.0899,
+      "Avg_Utilization_Ratio": 0.624
+    },
+    "Avg_Open_To_Buy": {
+      "Customer_Age": 0.0012,
+      "Dependent_count": 0.0683,
+      "Months_on_book": 0.0067,
+      "Total_Relationship_Count": -0.0726,
+      "Months_Inactive_12_mon": -0.0166,
+      "Contacts_Count_12_mon": 0.0256,
+      "Credit_Limit": 0.996,
+      "Total_Revolving_Bal": -0.0472,
+      "Avg_Open_To_Buy": 1.0,
+      "Total_Amt_Chng_Q4_Q1": 0.0076,
+      "Total_Trans_Amt": 0.1659,
+      "Total_Trans_Ct": 0.0709,
+      "Total_Ct_Chng_Q4_Q1": -0.0101,
+      "Avg_Utilization_Ratio": -0.5388
+    },
+    "Total_Amt_Chng_Q4_Q1": {
+      "Customer_Age": -0.062,
+      "Dependent_count": -0.0354,
+      "Months_on_book": -0.049,
+      "Total_Relationship_Count": 0.0501,
+      "Months_Inactive_12_mon": -0.0322,
+      "Contacts_Count_12_mon": -0.0244,
+      "Credit_Limit": 0.0128,
+      "Total_Revolving_Bal": 0.0582,
+      "Avg_Open_To_Buy": 0.0076,
+      "Total_Amt_Chng_Q4_Q1": 1.0,
+      "Total_Trans_Amt": 0.0397,
+      "Total_Trans_Ct": 0.0055,
+      "Total_Ct_Chng_Q4_Q1": 0.3842,
+      "Avg_Utilization_Ratio": 0.0352
+    },
+    "Total_Trans_Amt": {
+      "Customer_Age": -0.0464,
+      "Dependent_count": 0.025,
+      "Months_on_book": -0.0386,
+      "Total_Relationship_Count": -0.3472,
+      "Months_Inactive_12_mon": -0.037,
+      "Contacts_Count_12_mon": -0.1128,
+      "Credit_Limit": 0.1717,
+      "Total_Revolving_Bal": 0.0644,
+      "Avg_Open_To_Buy": 0.1659,
+      "Total_Amt_Chng_Q4_Q1": 0.0397,
+      "Total_Trans_Amt": 1.0,
+      "Total_Trans_Ct": 0.8072,
+      "Total_Ct_Chng_Q4_Q1": 0.0856,
+      "Avg_Utilization_Ratio": -0.083
+    },
+    "Total_Trans_Ct": {
+      "Customer_Age": -0.0671,
+      "Dependent_count": 0.0499,
+      "Months_on_book": -0.0498,
+      "Total_Relationship_Count": -0.2419,
+      "Months_Inactive_12_mon": -0.0428,
+      "Contacts_Count_12_mon": -0.1522,
+      "Credit_Limit": 0.0759,
+      "Total_Revolving_Bal": 0.0561,
+      "Avg_Open_To_Buy": 0.0709,
+      "Total_Amt_Chng_Q4_Q1": 0.0055,
+      "Total_Trans_Amt": 0.8072,
+      "Total_Trans_Ct": 1.0,
+      "Total_Ct_Chng_Q4_Q1": 0.1123,
+      "Avg_Utilization_Ratio": 0.0028
+    },
+    "Total_Ct_Chng_Q4_Q1": {
+      "Customer_Age": -0.0121,
+      "Dependent_count": 0.0111,
+      "Months_on_book": -0.0141,
+      "Total_Relationship_Count": 0.0408,
+      "Months_Inactive_12_mon": -0.039,
+      "Contacts_Count_12_mon": -0.095,
+      "Credit_Limit": -0.002,
+      "Total_Revolving_Bal": 0.0899,
+      "Avg_Open_To_Buy": -0.0101,
+      "Total_Amt_Chng_Q4_Q1": 0.3842,
+      "Total_Trans_Amt": 0.0856,
+      "Total_Trans_Ct": 0.1123,
+      "Total_Ct_Chng_Q4_Q1": 1.0,
+      "Avg_Utilization_Ratio": 0.0741
+    },
+    "Avg_Utilization_Ratio": {
+      "Customer_Age": 0.0071,
+      "Dependent_count": -0.0371,
+      "Months_on_book": -0.0075,
+      "Total_Relationship_Count": 0.0677,
+      "Months_Inactive_12_mon": -0.0075,
+      "Contacts_Count_12_mon": -0.0555,
+      "Credit_Limit": -0.483,
+      "Total_Revolving_Bal": 0.624,
+      "Avg_Open_To_Buy": -0.5388,
+      "Total_Amt_Chng_Q4_Q1": 0.0352,
+      "Total_Trans_Amt": -0.083,
+      "Total_Trans_Ct": 0.0028,
+      "Total_Ct_Chng_Q4_Q1": 0.0741,
+      "Avg_Utilization_Ratio": 1.0
+    }
+  }
+}

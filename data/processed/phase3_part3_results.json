@@ -1,0 +1,1160 @@
+{
+  "shap_ranked_features_aggregated": [
+    {
+      "feature": "Total_Trans_Ct",
+      "mean_abs_shap": 2.5072,
+      "type": "numerical",
+      "rank": 1
+    },
+    {
+      "feature": "Total_Trans_Amt",
+      "mean_abs_shap": 1.4173,
+      "type": "numerical",
+      "rank": 2
+    },
+    {
+      "feature": "Total_Revolving_Bal",
+      "mean_abs_shap": 0.8643,
+      "type": "numerical",
+      "rank": 3
+    },
+    {
+      "feature": "Months_Inactive_12_mon",
+      "mean_abs_shap": 0.5567,
+      "type": "numerical",
+      "rank": 4
+    },
+    {
+      "feature": "Total_Ct_Chng_Q4_Q1",
+      "mean_abs_shap": 0.4467,
+      "type": "numerical",
+      "rank": 5
+    },
+    {
+      "feature": "Total_Amt_Chng_Q4_Q1",
+      "mean_abs_shap": 0.4429,
+      "type": "numerical",
+      "rank": 6
+    },
+    {
+      "feature": "Total_Relationship_Count",
+      "mean_abs_shap": 0.4113,
+      "type": "numerical",
+      "rank": 7
+    },
+    {
+      "feature": "Contacts_Count_12_mon",
+      "mean_abs_shap": 0.2991,
+      "type": "numerical",
+      "rank": 8
+    },
+    {
+      "feature": "Credit_Limit",
+      "mean_abs_shap": 0.2598,
+      "type": "numerical",
+      "rank": 9
+    },
+    {
+      "feature": "Customer_Age",
+      "mean_abs_shap": 0.2428,
+      "type": "numerical",
+      "rank": 10
+    },
+    {
+      "feature": "Avg_Utilization_Ratio",
+      "mean_abs_shap": 0.1494,
+      "type": "numerical",
+      "rank": 11
+    },
+    {
+      "feature": "Marital_Status",
+      "mean_abs_shap": 0.1154,
+      "type": "categorical",
+      "rank": 12
+    },
+    {
+      "feature": "Months_on_book",
+      "mean_abs_shap": 0.1135,
+      "type": "numerical",
+      "rank": 13
+    },
+    {
+      "feature": "Income_Category",
+      "mean_abs_shap": 0.1078,
+      "type": "categorical",
+      "rank": 14
+    },
+    {
+      "feature": "Gender",
+      "mean_abs_shap": 0.0874,
+      "type": "categorical",
+      "rank": 15
+    },
+    {
+      "feature": "Education_Level",
+      "mean_abs_shap": 0.0801,
+      "type": "categorical",
+      "rank": 16
+    },
+    {
+      "feature": "Dependent_count",
+      "mean_abs_shap": 0.045,
+      "type": "numerical",
+      "rank": 17
+    },
+    {
+      "feature": "Card_Category",
+      "mean_abs_shap": 0.0069,
+      "type": "categorical",
+      "rank": 18
+    }
+  ],
+  "shap_ranked_features_transformed": [
+    {
+      "feature": "Total_Trans_Ct",
+      "mean_abs_shap": 2.5071864747617267
+    },
+    {
+      "feature": "Total_Trans_Amt",
+      "mean_abs_shap": 1.417306008691961
+    },
+    {
+      "feature": "Total_Revolving_Bal",
+      "mean_abs_shap": 0.8643393323319786
+    },
+    {
+      "feature": "Months_Inactive_12_mon",
+      "mean_abs_shap": 0.5566532438004218
+    },
+    {
+      "feature": "Total_Ct_Chng_Q4_Q1",
+      "mean_abs_shap": 0.4466695132598422
+    },
+    {
+      "feature": "Total_Amt_Chng_Q4_Q1",
+      "mean_abs_shap": 0.44285247333777183
+    },
+    {
+      "feature": "Total_Relationship_Count",
+      "mean_abs_shap": 0.41128599208040517
+    },
+    {
+      "feature": "Contacts_Count_12_mon",
+      "mean_abs_shap": 0.29913384259411124
+    },
+    {
+      "feature": "Credit_Limit",
+      "mean_abs_shap": 0.25978256506423175
+    },
+    {
+      "feature": "Customer_Age",
+      "mean_abs_shap": 0.2428105982691663
+    },
+    {
+      "feature": "Avg_Utilization_Ratio",
+      "mean_abs_shap": 0.14943997579613558
+    },
+    {
+      "feature": "Months_on_book",
+      "mean_abs_shap": 0.11353784963920076
+    },
+    {
+      "feature": "Gender_F",
+      "mean_abs_shap": 0.06404884496627407
+    },
+    {
+      "feature": "Marital_Status_Single",
+      "mean_abs_shap": 0.052214797104003736
+    },
+    {
+      "feature": "Marital_Status_Married",
+      "mean_abs_shap": 0.05118847628880389
+    },
+    {
+      "feature": "Income_Category_$40K - $60K",
+      "mean_abs_shap": 0.04742035972238983
+    },
+    {
+      "feature": "Dependent_count",
+      "mean_abs_shap": 0.04504802652911108
+    },
+    {
+      "feature": "Income_Category_$60K - $80K",
+      "mean_abs_shap": 0.03657764872613745
+    },
+    {
+      "feature": "Gender_M",
+      "mean_abs_shap": 0.023374434202880517
+    },
+    {
+      "feature": "Education_Level_Doctorate",
+      "mean_abs_shap": 0.021466327663106556
+    }
+  ],
+  "permutation_importance_holdout": [
+    {
+      "feature": "Total_Trans_Ct",
+      "perm_importance_mean": 0.44826568881230805,
+      "perm_importance_std": 0.018170745136489575,
+      "rank": 1
+    },
+    {
+      "feature": "Total_Trans_Amt",
+      "perm_importance_mean": 0.3136648628185216,
+      "perm_importance_std": 0.013671206009907892,
+      "rank": 2
+    },
+    {
+      "feature": "Total_Relationship_Count",
+      "perm_importance_mean": 0.03472219920033718,
+      "perm_importance_std": 0.0059413614695940095,
+      "rank": 3
+    },
+    {
+      "feature": "Total_Amt_Chng_Q4_Q1",
+      "perm_importance_mean": 0.03178892852823266,
+      "perm_importance_std": 0.00398711760964996,
+      "rank": 4
+    },
+    {
+      "feature": "Total_Revolving_Bal",
+      "perm_importance_mean": 0.023544415272186713,
+      "perm_importance_std": 0.004244283962237555,
+      "rank": 5
+    },
+    {
+      "feature": "Total_Ct_Chng_Q4_Q1",
+      "perm_importance_mean": 0.016579360122825217,
+      "perm_importance_std": 0.0028004868610295814,
+      "rank": 6
+    },
+    {
+      "feature": "Customer_Age",
+      "perm_importance_mean": 0.015491626056110153,
+      "perm_importance_std": 0.001705314245156546,
+      "rank": 7
+    },
+    {
+      "feature": "Credit_Limit",
+      "perm_importance_mean": 0.009585789438262115,
+      "perm_importance_std": 0.0021639353601056455,
+      "rank": 8
+    },
+    {
+      "feature": "Contacts_Count_12_mon",
+      "perm_importance_mean": 0.00917493470840205,
+      "perm_importance_std": 0.002599653462158507,
+      "rank": 9
+    },
+    {
+      "feature": "Months_Inactive_12_mon",
+      "perm_importance_mean": 0.00737648248187055,
+      "perm_importance_std": 0.0028359698315693006,
+      "rank": 10
+    },
+    {
+      "feature": "Months_on_book",
+      "perm_importance_mean": 0.0025159959049006033,
+      "perm_importance_std": 0.0010152771114965088,
+      "rank": 11
+    },
+    {
+      "feature": "Avg_Utilization_Ratio",
+      "perm_importance_mean": 0.0023751117542641365,
+      "perm_importance_std": 0.0007107640326418866,
+      "rank": 12
+    },
+    {
+      "feature": "Marital_Status",
+      "perm_importance_mean": 0.00149241201071173,
+      "perm_importance_std": 0.0008513271849045111,
+      "rank": 13
+    },
+    {
+      "feature": "Gender",
+      "perm_importance_mean": 0.0011119060589150575,
+      "perm_importance_std": 0.0004681866267463652,
+      "rank": 14
+    },
+    {
+      "feature": "Dependent_count",
+      "perm_importance_mean": 0.0002448803046403936,
+      "perm_importance_std": 0.00047358191340737127,
+      "rank": 15
+    },
+    {
+      "feature": "Education_Level",
+      "perm_importance_mean": 6.627224951230026e-05,
+      "perm_importance_std": 0.00033627740194495286,
+      "rank": 16
+    },
+    {
+      "feature": "Card_Category",
+      "perm_importance_mean": -5.9397512211145644e-05,
+      "perm_importance_std": 7.36643678555315e-05,
+      "rank": 17
+    },
+    {
+      "feature": "Income_Category",
+      "perm_importance_mean": -0.00035993354305053905,
+      "perm_importance_std": 0.000368316324698424,
+      "rank": 18
+    }
+  ],
+  "directional_analysis": {
+    "Total_Trans_Ct": {
+      "spearman_corr": -0.957798484591899,
+      "pearson_corr": -0.9357951202453221,
+      "direction": "Inverse (Higher value decreases churn risk)",
+      "high_risk_region_summary": "Values 29.00 to 63.00",
+      "protective_region_summary": "Values 68.00 to 104.00",
+      "grid_points": [
+        30.0,
+        33.125,
+        36.25,
+        39.375,
+        42.5,
+        45.625,
+        48.75,
+        51.875
+      ],
+      "pd_values": [
+        0.5686775584996269,
+        0.2996033110449942,
+        0.0748114978115442,
+        0.050632038889759354,
+        -0.11626927673502045,
+        -0.7149205966274373,
+        -1.18027003551358,
+        -1.5117764916429908
+      ]
+    },
+    "Total_Ct_Chng_Q4_Q1": {
+      "spearman_corr": -0.8330721550636063,
+      "pearson_corr": -0.8636835598011537,
+      "direction": "Inverse (Higher value decreases churn risk)",
+      "high_risk_region_summary": "Values 0.32 to 0.62",
+      "protective_region_summary": "Values 0.65 to 1.00",
+      "grid_points": [
+        0.36313,
+        0.3920358333333333,
+        0.4209416666666666,
+        0.4498474999999999,
+        0.4787533333333332,
+        0.5076591666666666,
+        0.5365649999999997,
+        0.5654708333333331
+      ],
+      "pd_values": [
+        -3.0124102304639386,
+        -2.9711258551331716,
+        -3.0587874886026905,
+        -3.1167935572931156,
+        -3.138533363466195,
+        -3.246742144566145,
+        -3.4502787475861485,
+        -3.6794454580202296
+      ]
+    },
+    "Total_Revolving_Bal": {
+      "spearman_corr": -0.574631518666713,
+      "pearson_corr": -0.6173163236921277,
+      "direction": "Inverse (Higher value decreases churn risk)",
+      "high_risk_region_summary": "Values 0.00 to 2517.00",
+      "protective_region_summary": "Values 1084.00 to 2097.00",
+      "grid_points": [
+        0.0,
+        104.875,
+        209.75,
+        314.625,
+        419.5,
+        524.375,
+        629.25,
+        734.125
+      ],
+      "pd_values": [
+        -2.580778947453261,
+        -2.338642933482452,
+        -2.338642933482452,
+        -2.349188812430203,
+        -2.349188812430203,
+        -2.5707704817656323,
+        -3.2768979094701756,
+        -3.7485684099024335
+      ]
+    },
+    "Avg_Utilization_Ratio": {
+      "spearman_corr": -0.5952919875254509,
+      "pearson_corr": -0.4151967453994875,
+      "direction": "Inverse (Higher value decreases churn risk)",
+      "high_risk_region_summary": "Values 0.00 to 0.80",
+      "protective_region_summary": "Values 0.08 to 0.71",
+      "grid_points": [
+        0.0,
+        0.033375,
+        0.06675,
+        0.100125,
+        0.1335,
+        0.166875,
+        0.20025,
+        0.23362500000000003
+      ],
+      "pd_values": [
+        -3.7559222474803917,
+        -3.7642702278064917,
+        -4.145751495121482,
+        -4.021567497398774,
+        -4.005138657627775,
+        -3.973950087183995,
+        -4.035398810083519,
+        -4.039246092920103
+      ]
+    },
+    "Total_Trans_Amt": {
+      "spearman_corr": 0.3704100169274549,
+      "pearson_corr": 0.3460900372367498,
+      "direction": "Direct (Higher value increases churn risk)",
+      "high_risk_region_summary": "Values 2065.00 to 14474.00",
+      "protective_region_summary": "Values 1460.00 to 4751.00",
+      "grid_points": [
+        1327.71,
+        1864.8295833333332,
+        2401.9491666666663,
+        2939.06875,
+        3476.188333333333,
+        4013.307916666666,
+        4550.4275,
+        5087.547083333333
+      ],
+      "pd_values": [
+        -5.206414619702407,
+        -4.129158129161501,
+        -1.940205225959499,
+        -2.4337163838081777,
+        -4.667416048488832,
+        -4.634915604578993,
+        -3.8615866796279996,
+        -3.343470512395786
+      ]
+    },
+    "Contacts_Count_12_mon": {
+      "spearman_corr": 0.9066445529321877,
+      "pearson_corr": 0.7507307859368886,
+      "direction": "Direct (Higher value increases churn risk)",
+      "high_risk_region_summary": "Values 3.00 to 4.00",
+      "protective_region_summary": "Values 1.00 to 2.00",
+      "grid_points": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0
+      ],
+      "pd_values": [
+        -5.710617033412441,
+        -4.23229049358539,
+        -4.0929334937330974,
+        -3.699791156849104,
+        -3.5983090691281436,
+        -3.4881667104713316,
+        1.2066771226111326
+      ]
+    },
+    "Months_Inactive_12_mon": {
+      "spearman_corr": 0.9089970230480148,
+      "pearson_corr": 0.8204702397542896,
+      "direction": "Direct (Higher value increases churn risk)",
+      "high_risk_region_summary": "Values 2.00 to 3.00",
+      "protective_region_summary": "Values 1.00 to 2.00",
+      "grid_points": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0
+      ],
+      "pd_values": [
+        -5.25015088504076,
+        -5.25015088504076,
+        -3.8238514267020878,
+        -3.4462916029695907,
+        -3.268782903239497,
+        -3.4116012514675362,
+        -3.46923436435529
+      ]
+    },
+    "Total_Relationship_Count": {
+      "spearman_corr": -0.8345320046659337,
+      "pearson_corr": -0.7572864485412997,
+      "direction": "Inverse (Higher value decreases churn risk)",
+      "high_risk_region_summary": "Values 1.00 to 3.00",
+      "protective_region_summary": "Values 3.00 to 6.00",
+      "grid_points": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0
+      ],
+      "pd_values": [
+        -2.178071939439234,
+        -2.48814073599939,
+        -3.918846773483138,
+        -4.144334063730395,
+        -4.1233675152106075,
+        -4.3599656621389
+      ]
+    }
+  },
+  "interaction_investigation": {
+    "Total_Trans_Ct x Total_Revolving_Bal": {
+      "feature_1": "Total_Trans_Ct",
+      "feature_2": "Total_Revolving_Bal",
+      "grid_1_sample": [
+        30.0,
+        38.333333333333336,
+        46.66666666666667,
+        55.0
+      ],
+      "grid_2_sample": [
+        0.0,
+        279.6666666666667,
+        559.3333333333334,
+        839.0
+      ],
+      "grid_variance": 10.452732561429189,
+      "interaction_presence": "Strong / Highly Meaningful"
+    },
+    "Total_Trans_Ct x Total_Ct_Chng_Q4_Q1": {
+      "feature_1": "Total_Trans_Ct",
+      "feature_2": "Total_Ct_Chng_Q4_Q1",
+      "grid_1_sample": [
+        30.0,
+        38.333333333333336,
+        46.66666666666667,
+        55.0
+      ],
+      "grid_2_sample": [
+        0.36313,
+        0.4402122222222221,
+        0.5172944444444443,
+        0.5943766666666663
+      ],
+      "grid_variance": 8.891603639671654,
+      "interaction_presence": "Strong / Highly Meaningful"
+    },
+    "Months_Inactive_12_mon x Total_Trans_Ct": {
+      "feature_1": "Months_Inactive_12_mon",
+      "feature_2": "Total_Trans_Ct",
+      "grid_1_sample": [
+        0.0,
+        1.0,
+        2.0,
+        3.0
+      ],
+      "grid_2_sample": [
+        30.0,
+        38.333333333333336,
+        46.66666666666667,
+        55.0
+      ],
+      "grid_variance": 10.115400629459051,
+      "interaction_presence": "Strong / Highly Meaningful"
+    },
+    "Contacts_Count_12_mon x Months_Inactive_12_mon": {
+      "feature_1": "Contacts_Count_12_mon",
+      "feature_2": "Months_Inactive_12_mon",
+      "grid_1_sample": [
+        0.0,
+        1.0,
+        2.0,
+        3.0
+      ],
+      "grid_2_sample": [
+        0.0,
+        1.0,
+        2.0,
+        3.0
+      ],
+      "grid_variance": 4.655115729742269,
+      "interaction_presence": "Strong / Highly Meaningful"
+    },
+    "Total_Relationship_Count x Total_Trans_Ct": {
+      "feature_1": "Total_Relationship_Count",
+      "feature_2": "Total_Trans_Ct",
+      "grid_1_sample": [
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "grid_2_sample": [
+        30.0,
+        38.333333333333336,
+        46.66666666666667,
+        55.0
+      ],
+      "grid_variance": 12.591378127127275,
+      "interaction_presence": "Strong / Highly Meaningful"
+    }
+  },
+  "representative_customer_explanations": [
+    {
+      "case_id": "CASE-VHR-01",
+      "description": "Very High Risk Churner (True Positive)",
+      "actual_status": "Attrited Customer",
+      "predicted_churn_prob": 0.9975,
+      "risk_tier_at_0_35": "High Risk (Actionable)",
+      "risk_tier_at_0_50": "High Risk",
+      "key_feature_values": {
+        "Total_Trans_Ct": 63,
+        "Total_Ct_Chng_Q4_Q1": 0.75,
+        "Total_Revolving_Bal": 2517,
+        "Avg_Utilization_Ratio": 0.073,
+        "Total_Trans_Amt": 7866,
+        "Contacts_Count_12_mon": 3,
+        "Months_Inactive_12_mon": 3,
+        "Total_Relationship_Count": 6
+      },
+      "top_risk_drivers": [
+        [
+          "Total_Trans_Amt",
+          5.5995,
+          7866
+        ],
+        [
+          "Total_Trans_Ct",
+          2.7036,
+          63
+        ],
+        [
+          "Total_Amt_Chng_Q4_Q1",
+          1.3856,
+          1.052
+        ],
+        [
+          "Total_Revolving_Bal",
+          0.8586,
+          2517
+        ]
+      ],
+      "top_protective_factors": [
+        [
+          "Total_Ct_Chng_Q4_Q1",
+          -0.1926,
+          0.75
+        ],
+        [
+          "Marital_Status",
+          -0.1874,
+          "Married"
+        ],
+        [
+          "Customer_Age",
+          -0.1361,
+          39
+        ],
+        [
+          "Education_Level",
+          -0.0519,
+          "Unknown"
+        ]
+      ]
+    },
+    {
+      "case_id": "CASE-MED-02",
+      "description": "Medium Risk Borderline Churner (True Positive at 0.35)",
+      "actual_status": "Attrited Customer",
+      "predicted_churn_prob": 0.418,
+      "risk_tier_at_0_35": "High Risk (Actionable)",
+      "risk_tier_at_0_50": "Low Risk",
+      "key_feature_values": {
+        "Total_Trans_Ct": 44,
+        "Total_Ct_Chng_Q4_Q1": 0.517,
+        "Total_Revolving_Bal": 0,
+        "Avg_Utilization_Ratio": 0.0,
+        "Total_Trans_Amt": 2533,
+        "Contacts_Count_12_mon": 2,
+        "Months_Inactive_12_mon": 1,
+        "Total_Relationship_Count": 6
+      },
+      "top_risk_drivers": [
+        [
+          "Total_Trans_Ct",
+          3.5255,
+          44
+        ],
+        [
+          "Total_Trans_Amt",
+          2.4868,
+          2533
+        ],
+        [
+          "Total_Revolving_Bal",
+          1.3772,
+          0
+        ],
+        [
+          "Total_Ct_Chng_Q4_Q1",
+          0.6062,
+          0.517
+        ]
+      ],
+      "top_protective_factors": [
+        [
+          "Customer_Age",
+          -1.6666,
+          30
+        ],
+        [
+          "Months_Inactive_12_mon",
+          -1.1406,
+          1
+        ],
+        [
+          "Total_Relationship_Count",
+          -0.5111,
+          6
+        ],
+        [
+          "Education_Level",
+          -0.1791,
+          "Uneducated"
+        ]
+      ]
+    },
+    {
+      "case_id": "CASE-LOW-03",
+      "description": "Low Risk Active Account (True Negative)",
+      "actual_status": "Existing Customer",
+      "predicted_churn_prob": 0.0007,
+      "risk_tier_at_0_35": "Low / Moderate Risk (Standard Service)",
+      "risk_tier_at_0_50": "Low Risk",
+      "key_feature_values": {
+        "Total_Trans_Ct": 70,
+        "Total_Ct_Chng_Q4_Q1": 0.591,
+        "Total_Revolving_Bal": 2073,
+        "Avg_Utilization_Ratio": 0.643,
+        "Total_Trans_Amt": 3250,
+        "Contacts_Count_12_mon": 2,
+        "Months_Inactive_12_mon": 2,
+        "Total_Relationship_Count": 4
+      },
+      "top_risk_drivers": [
+        [
+          "Total_Amt_Chng_Q4_Q1",
+          1.2161,
+          1.035
+        ],
+        [
+          "Credit_Limit",
+          0.2355,
+          3226.0
+        ],
+        [
+          "Total_Ct_Chng_Q4_Q1",
+          0.1482,
+          0.591
+        ],
+        [
+          "Months_on_book",
+          0.1351,
+          56
+        ]
+      ],
+      "top_protective_factors": [
+        [
+          "Total_Trans_Ct",
+          -1.1217,
+          70
+        ],
+        [
+          "Customer_Age",
+          -0.9105,
+          65
+        ],
+        [
+          "Total_Revolving_Bal",
+          -0.585,
+          2073
+        ],
+        [
+          "Total_Trans_Amt",
+          -0.2304,
+          3250
+        ]
+      ]
+    },
+    {
+      "case_id": "CASE-FPO-04",
+      "description": "False Alarm / False Positive (Existing Customer flagged at 0.50)",
+      "actual_status": "Existing Customer",
+      "predicted_churn_prob": 0.5626,
+      "risk_tier_at_0_35": "High Risk (Actionable)",
+      "risk_tier_at_0_50": "High Risk",
+      "key_feature_values": {
+        "Total_Trans_Ct": 90,
+        "Total_Ct_Chng_Q4_Q1": 0.915,
+        "Total_Revolving_Bal": 0,
+        "Avg_Utilization_Ratio": 0.0,
+        "Total_Trans_Amt": 8198,
+        "Contacts_Count_12_mon": 3,
+        "Months_Inactive_12_mon": 3,
+        "Total_Relationship_Count": 2
+      },
+      "top_risk_drivers": [
+        [
+          "Total_Trans_Amt",
+          4.4993,
+          8198
+        ],
+        [
+          "Total_Revolving_Bal",
+          1.5475,
+          0
+        ],
+        [
+          "Total_Relationship_Count",
+          0.4548,
+          2
+        ],
+        [
+          "Months_Inactive_12_mon",
+          0.4233,
+          3
+        ]
+      ],
+      "top_protective_factors": [
+        [
+          "Total_Trans_Ct",
+          -2.3002,
+          90
+        ],
+        [
+          "Total_Amt_Chng_Q4_Q1",
+          -0.3492,
+          0.823
+        ],
+        [
+          "Months_on_book",
+          -0.0554,
+          30
+        ],
+        [
+          "Income_Category",
+          -0.0319,
+          "Less than $40K"
+        ]
+      ]
+    },
+    {
+      "case_id": "CASE-FNE-05",
+      "description": "Missed Churner / False Negative (Attrited Customer predicted low risk)",
+      "actual_status": "Attrited Customer",
+      "predicted_churn_prob": 0.0237,
+      "risk_tier_at_0_35": "Low / Moderate Risk (Standard Service)",
+      "risk_tier_at_0_50": "Low Risk",
+      "key_feature_values": {
+        "Total_Trans_Ct": 59,
+        "Total_Ct_Chng_Q4_Q1": 0.439,
+        "Total_Revolving_Bal": 0,
+        "Avg_Utilization_Ratio": 0.0,
+        "Total_Trans_Amt": 4517,
+        "Contacts_Count_12_mon": 4,
+        "Months_Inactive_12_mon": 1,
+        "Total_Relationship_Count": 6
+      },
+      "top_risk_drivers": [
+        [
+          "Total_Revolving_Bal",
+          1.501,
+          0
+        ],
+        [
+          "Total_Trans_Ct",
+          1.1985,
+          59
+        ],
+        [
+          "Total_Ct_Chng_Q4_Q1",
+          0.9899,
+          0.439
+        ],
+        [
+          "Income_Category",
+          0.267,
+          "$40K - $60K"
+        ]
+      ],
+      "top_protective_factors": [
+        [
+          "Months_Inactive_12_mon",
+          -1.295,
+          1
+        ],
+        [
+          "Total_Relationship_Count",
+          -0.6813,
+          6
+        ],
+        [
+          "Total_Trans_Amt",
+          -0.585,
+          4517
+        ],
+        [
+          "Marital_Status",
+          -0.0864,
+          "Married"
+        ]
+      ]
+    }
+  ],
+  "demographic_fairness_audit": {
+    "Gender": {
+      "F": {
+        "n_customers": 1086,
+        "n_churners": 181,
+        "churn_prevalence_pct": 16.67,
+        "recall_pct": 92.27,
+        "precision_pct": 92.27,
+        "fpr_pct": 1.55,
+        "fnr_pct": 7.73,
+        "roc_auc": 0.9945
+      },
+      "M": {
+        "n_customers": 940,
+        "n_churners": 144,
+        "churn_prevalence_pct": 15.32,
+        "recall_pct": 86.11,
+        "precision_pct": 89.86,
+        "fpr_pct": 1.76,
+        "fnr_pct": 13.89,
+        "roc_auc": 0.9898
+      }
+    },
+    "Age_Group": {
+      "<40": {
+        "n_customers": 432,
+        "n_churners": 64,
+        "churn_prevalence_pct": 14.81,
+        "recall_pct": 89.06,
+        "precision_pct": 90.48,
+        "fpr_pct": 1.63,
+        "fnr_pct": 10.94,
+        "roc_auc": 0.9942
+      },
+      "40-49": {
+        "n_customers": 907,
+        "n_churners": 145,
+        "churn_prevalence_pct": 15.99,
+        "recall_pct": 91.72,
+        "precision_pct": 91.72,
+        "fpr_pct": 1.57,
+        "fnr_pct": 8.28,
+        "roc_auc": 0.9936
+      },
+      "50-59": {
+        "n_customers": 575,
+        "n_churners": 94,
+        "churn_prevalence_pct": 16.35,
+        "recall_pct": 91.49,
+        "precision_pct": 91.49,
+        "fpr_pct": 1.66,
+        "fnr_pct": 8.51,
+        "roc_auc": 0.9941
+      },
+      "60+": {
+        "n_customers": 112,
+        "n_churners": 22,
+        "churn_prevalence_pct": 19.64,
+        "recall_pct": 68.18,
+        "precision_pct": 88.24,
+        "fpr_pct": 2.22,
+        "fnr_pct": 31.82,
+        "roc_auc": 0.9753
+      }
+    },
+    "Income_Category": {
+      "$120K +": {
+        "n_customers": 139,
+        "n_churners": 21,
+        "churn_prevalence_pct": 15.11,
+        "recall_pct": 90.48,
+        "precision_pct": 95.0,
+        "fpr_pct": 0.85,
+        "fnr_pct": 9.52,
+        "roc_auc": 0.9944
+      },
+      "$40K - $60K": {
+        "n_customers": 340,
+        "n_churners": 51,
+        "churn_prevalence_pct": 15.0,
+        "recall_pct": 90.2,
+        "precision_pct": 95.83,
+        "fpr_pct": 0.69,
+        "fnr_pct": 9.8,
+        "roc_auc": 0.9944
+      },
+      "$60K - $80K": {
+        "n_customers": 266,
+        "n_churners": 32,
+        "churn_prevalence_pct": 12.03,
+        "recall_pct": 75.0,
+        "precision_pct": 85.71,
+        "fpr_pct": 1.71,
+        "fnr_pct": 25.0,
+        "roc_auc": 0.9869
+      },
+      "$80K - $120K": {
+        "n_customers": 326,
+        "n_churners": 63,
+        "churn_prevalence_pct": 19.33,
+        "recall_pct": 88.89,
+        "precision_pct": 90.32,
+        "fpr_pct": 2.28,
+        "fnr_pct": 11.11,
+        "roc_auc": 0.9889
+      },
+      "Less than $40K": {
+        "n_customers": 729,
+        "n_churners": 124,
+        "churn_prevalence_pct": 17.01,
+        "recall_pct": 91.94,
+        "precision_pct": 91.94,
+        "fpr_pct": 1.65,
+        "fnr_pct": 8.06,
+        "roc_auc": 0.9936
+      },
+      "Unknown": {
+        "n_customers": 226,
+        "n_churners": 34,
+        "churn_prevalence_pct": 15.04,
+        "recall_pct": 94.12,
+        "precision_pct": 86.49,
+        "fpr_pct": 2.6,
+        "fnr_pct": 5.88,
+        "roc_auc": 0.9954
+      }
+    },
+    "Marital_Status": {
+      "Divorced": {
+        "n_customers": 149,
+        "n_churners": 34,
+        "churn_prevalence_pct": 22.82,
+        "recall_pct": 91.18,
+        "precision_pct": 93.94,
+        "fpr_pct": 1.74,
+        "fnr_pct": 8.82,
+        "roc_auc": 0.9951
+      },
+      "Married": {
+        "n_customers": 932,
+        "n_churners": 133,
+        "churn_prevalence_pct": 14.27,
+        "recall_pct": 88.72,
+        "precision_pct": 92.19,
+        "fpr_pct": 1.25,
+        "fnr_pct": 11.28,
+        "roc_auc": 0.9932
+      },
+      "Single": {
+        "n_customers": 801,
+        "n_churners": 137,
+        "churn_prevalence_pct": 17.1,
+        "recall_pct": 89.05,
+        "precision_pct": 89.05,
+        "fpr_pct": 2.26,
+        "fnr_pct": 10.95,
+        "roc_auc": 0.9911
+      },
+      "Unknown": {
+        "n_customers": 144,
+        "n_churners": 21,
+        "churn_prevalence_pct": 14.58,
+        "recall_pct": 95.24,
+        "precision_pct": 95.24,
+        "fpr_pct": 0.81,
+        "fnr_pct": 4.76,
+        "roc_auc": 0.9938
+      }
+    },
+    "Education_Level": {
+      "College": {
+        "n_customers": 217,
+        "n_churners": 36,
+        "churn_prevalence_pct": 16.59,
+        "recall_pct": 94.44,
+        "precision_pct": 97.14,
+        "fpr_pct": 0.55,
+        "fnr_pct": 5.56,
+        "roc_auc": 0.9965
+      },
+      "Doctorate": {
+        "n_customers": 95,
+        "n_churners": 22,
+        "churn_prevalence_pct": 23.16,
+        "recall_pct": 95.45,
+        "precision_pct": 80.77,
+        "fpr_pct": 6.85,
+        "fnr_pct": 4.55,
+        "roc_auc": 0.9956
+      },
+      "Graduate": {
+        "n_customers": 646,
+        "n_churners": 105,
+        "churn_prevalence_pct": 16.25,
+        "recall_pct": 88.57,
+        "precision_pct": 90.29,
+        "fpr_pct": 1.85,
+        "fnr_pct": 11.43,
+        "roc_auc": 0.9917
+      },
+      "High School": {
+        "n_customers": 363,
+        "n_churners": 50,
+        "churn_prevalence_pct": 13.77,
+        "recall_pct": 86.0,
+        "precision_pct": 95.56,
+        "fpr_pct": 0.64,
+        "fnr_pct": 14.0,
+        "roc_auc": 0.9948
+      },
+      "Post-Graduate": {
+        "n_customers": 89,
+        "n_churners": 20,
+        "churn_prevalence_pct": 22.47,
+        "recall_pct": 90.0,
+        "precision_pct": 81.82,
+        "fpr_pct": 5.8,
+        "fnr_pct": 10.0,
+        "roc_auc": 0.9732
+      },
+      "Uneducated": {
+        "n_customers": 304,
+        "n_churners": 41,
+        "churn_prevalence_pct": 13.49,
+        "recall_pct": 95.12,
+        "precision_pct": 100.0,
+        "fpr_pct": 0.0,
+        "fnr_pct": 4.88,
+        "roc_auc": 0.9994
+      },
+      "Unknown": {
+        "n_customers": 312,
+        "n_churners": 51,
+        "churn_prevalence_pct": 16.35,
+        "recall_pct": 84.31,
+        "precision_pct": 87.76,
+        "fpr_pct": 2.3,
+        "fnr_pct": 15.69,
+        "roc_auc": 0.989
+      }
+    }
+  }
+}
