@@ -1,6 +1,5 @@
 {
   "name": "Attrivance - Customer Retention Intelligence",
   "description": "Identify customer disengagement before it becomes attrition. Estimate customer churn risk and prioritize retention review with calibrated scoring and TreeSHAP explainability.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "requestFramePermissions": []
 }
