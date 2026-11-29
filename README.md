@@ -55,7 +55,7 @@ The analytical pipeline is frozen and loaded as a persistent singleton in memory
 | Parameter | Specification |
 | :--- | :--- |
 | **Model Algorithm** | `HistGradientBoostingClassifier` |
-| **Model Version** | `1.0.0` (Immutable production artifact) |
+| **Model Version** | `1.0.0` (Versioned model artifact) |
 | **Artifact Path** | `retention_core/artifacts/model_v1.0.0.joblib` |
 | **Learning Rate** | `0.1` |
 | **Max Depth** | `5` |
@@ -75,7 +75,7 @@ The platform provides dual validated operating thresholds to support varying ope
 | Threshold Setting | Operating Policy | Model Recall | Model Precision | Recommended Operational Context |
 | :--- | :--- | :--- | :--- | :--- |
 | **0.35 (Primary)** | Balanced Retention Outreach | **89.5%** | **91.2%** | Standard operations: Captures ~90% of prospective churners with strong precision. Recommended for proactive account outreach. |
-| **0.50 (Conservative)** | Budget-Constrained High-Precision | **82.3%** | **93.8%** | Constrained capacity: Maximizes certainty per outreach attempt when retention budget or agent bandwidth is strictly capped. |
+| **0.50 (Conservative)** | Budget-Constrained High-Precision | **88.0%** | **93.8%** | Constrained capacity: Maximizes certainty per outreach attempt when retention budget or agent bandwidth is strictly capped. |
 
 ### Mathematical Invariance Principle
 Switching thresholds modifies the binary decision flag (`retention_flag: bool`) and the triage cohort size. The underlying calibrated probability estimate (`churn_probability: float`) remains **invariant** and mathematically unchanged regardless of threshold selection.
@@ -125,13 +125,13 @@ The application strictly avoids causal claims such as *"caused churn"* or *"will
 
 ---
 
-## 7. Setup, Development, and Production Execution
+## 7. Setup, Development, and Local Execution
 
 ### Prerequisites
 - Node.js 18+ and npm
 - Python 3.10+ with `scikit-learn==1.7.2`, `pandas>=2.0.0`, `numpy>=1.24.0`, `joblib>=1.3.0`, `shap>=0.45.0`, `pytest>=8.0.0` (see `requirements.txt`)
 
-> **Dependency & Runtime Note**: The production runtime environment runs scikit-learn 1.7.2. While the model artifact metadata references an upstream build string (`1.9.1`), all pipeline weights, decision trees, and inferences are verified identical and 100% numerically stable in scikit-learn 1.7.2 without model modification or retraining.
+> **Dependency & Model Compatibility Note**: `requirements.txt` pins scikit-learn 1.7.2, while the checked-in model artifact metadata records scikit-learn 1.9.1 as its export environment. The exact export environment is documented in `retention_core/artifacts/metadata.json`. Compatibility with the pinned runtime should be confirmed by running the model-loading and scoring tests in that environment.
 
 ### Development Mode
 ```bash
@@ -143,12 +143,12 @@ npm run dev
 ```
 Open browser at `http://localhost:3000`.
 
-### Production Build & Execution
+### Local Build & Execution
 ```bash
 # Build Vite client assets and compile server.ts to dist/server.cjs
 npm run build
 
-# Start production server
+# Start the application locally
 npm start
 ```
 
@@ -193,3 +193,6 @@ pytest -v
 1. **Observational & Non-Causal**: The model was trained on retrospective observational banking records. Predictions and SHAP feature attributions reflect statistical associations, not confirmed causal drivers. Changing an account parameter does not guarantee churn prevention.
 2. **Consumer Credit Domain**: The model pipeline is calibrated specifically for consumer revolving credit card portfolios adhering to the 18-predictor schema.
 3. **Operational Alignment**: Operating thresholds must be regularly reviewed against team capacity. If customer success capacity drops, teams should switch to the Conservative 0.50 threshold to prevent intervention backlogs.
+
+
+> **Deployment Status**: The application is implemented for local execution and has not yet been deployed to a public hosting environment.
