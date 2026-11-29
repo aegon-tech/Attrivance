@@ -135,20 +135,16 @@ The application strictly avoids causal claims such as *"caused churn"* or *"will
 
 ### Development Mode
 ```bash
-# Install Node dependencies (if needed)
 npm install
 
-# Start development server (boots Python service on 5001 and Express/Vite on 3000)
 npm run dev
 ```
 Open browser at `http://localhost:3000`.
 
 ### Local Build & Execution
 ```bash
-# Build Vite client assets and compile server.ts to dist/server.cjs
 npm run build
 
-# Start the application locally
 npm start
 ```
 
@@ -159,7 +155,6 @@ npm start
 The repository includes a comprehensive 21-test automated suite covering analytical logic, API contracts, input validation, threshold invariance, and schema sanitization:
 
 ```bash
-# Run full automated test suite with pytest
 pytest -v
 ```
 
@@ -193,6 +188,5 @@ pytest -v
 1. **Observational & Non-Causal**: The model was trained on retrospective observational banking records. Predictions and SHAP feature attributions reflect statistical associations, not confirmed causal drivers. Changing an account parameter does not guarantee churn prevention.
 2. **Consumer Credit Domain**: The model pipeline is calibrated specifically for consumer revolving credit card portfolios adhering to the 18-predictor schema.
 3. **Operational Alignment**: Operating thresholds must be regularly reviewed against team capacity. If customer success capacity drops, teams should switch to the Conservative 0.50 threshold to prevent intervention backlogs.
-
 
 > **Deployment Status**: The application is implemented for local execution and has not yet been deployed to a public hosting environment.
